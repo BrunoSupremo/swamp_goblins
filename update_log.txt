@@ -3,8 +3,6 @@ Additions:
 
 
 Changes:
-A goblin trader is guarantee to appear when growing a first goblin citizen on a foreign kingdom.
-Goblin traders will always have Dreamcatchers (shaman talisman) at stock. These should make progressing with goblins on foreign kingdoms easier if wanted.
 
 
 Changes for ACE:
@@ -12,11 +10,6 @@ Changes for ACE:
 
 
 Fixes:
-Fixed an infinite loop bug (a > b > c > a) on the crusher.
-Fixed crusher UI being recycled from market stalls (saying items are for trade instead of crushing)
-Last update this fix "Prevented babies leveling up from unintended methods (e.g. professor trait)" was not actually active. Now it is.
-Fixed a compatibility bug on a level 6 Shaman that would happen when using "Chef Goblin Ramsay" mod.
 
 
 Fixes for ACE:
-Fixed some invalid item categories from appearing on the crusher (raw resources and food)

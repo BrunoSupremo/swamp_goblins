@@ -793,6 +793,12 @@
 		"stonehearth/data/gm/campaigns/ambient_threats/arcs/trigger/ambient_threats/encounters/trash_mobs/raid_difficulty/epic_2_raids.json":	"file(data/gm/campaigns/ambient_threats/arcs/trigger/ambient_threats/encounters/trash_mobs/raid_difficulty/epic_2_raids.json)",
 		"stonehearth/data/gm/campaigns/ambient_threats/arcs/trigger/ambient_threats/encounters/trash_mobs/raid_difficulty/epic_4_raids.json":	"file(data/gm/campaigns/ambient_threats/arcs/trigger/ambient_threats/encounters/trash_mobs/raid_difficulty/epic_4_raids.json)",
 
+		"stonehearth_ace/data/gm/campaigns/candledark_ace/arcs/trigger/candledark_ace_arc.json":	"file(data/gm/campaigns/candledark_ace/arcs/trigger/candledark_ace_arc.json)",
+		"stonehearth_ace/data/gm/campaigns/candledark_ace/arcs/trigger/encounters/delay_before_elbezar_arrival.json":	"file(data/gm/campaigns/candledark_ace/arcs/trigger/encounters/delay_before_elbezar_arrival.json)",
+		"stonehearth_ace/data/gm/campaigns/candledark_ace/arcs/trigger/encounters/elbezar_explaining.json":				"file(data/gm/campaigns/candledark_ace/arcs/trigger/encounters/elbezar_explaining.json)",
+		"stonehearth_ace/data/gm/campaigns/candledark_ace/arcs/trigger/encounters/elbezar_explaining_peaceful.json":	"file(data/gm/campaigns/candledark_ace/arcs/trigger/encounters/elbezar_explaining.json)",
+		"stonehearth_ace/data/gm/campaigns/candledark_ace/arcs/trigger/encounters/treat_explanation.json":				"file(data/gm/campaigns/candledark_ace/arcs/trigger/encounters/treat_explanation.json)",
+
 		"stonehearth/data/gm/campaigns/dragonborn_king/arcs/trigger/dragonborn_king/dragonborn_king_arc.json": "file(data/gm/campaigns/dragonborn_king/arcs/trigger/dragonborn_king/dragonborn_king_arc.json)",
 		"stonehearth/data/gm/campaigns/dragonborn_king/arcs/trigger/dragonborn_king/encounters/spawn_enemy_entities.json":			"file(data/gm/campaigns/dragonborn_king/arcs/trigger/dragonborn_king/encounters/spawn_enemy_entities.json)",
 		"stonehearth/data/gm/campaigns/dragonborn_king/arcs/trigger/dragonborn_king/encounters/wait_for_enemy_death.json":			"file(data/gm/campaigns/dragonborn_king/arcs/trigger/dragonborn_king/encounters/wait_for_enemy_death.json)",
@@ -826,6 +832,9 @@
 		"stonehearth/data/gm/campaigns/trader/arcs/encounters/tier_1_shops/weapon_armor_shop_1.json":					"file(data/gm/campaigns/remove_firefly_clan.json)",
 		"stonehearth_ace:mixins:encounter:goblin_raid":																	"file(data/gm/campaigns/remove_firefly_clan.json)",
 		"stonehearth_ace/data/gm/campaigns/bonecarving/bonecarving_campaign.json":										"file(data/gm/campaigns/remove_firefly_clan.json)",
+		"stonehearth_ace/data/gm/campaigns/candledark_ace/arcs/trigger/encounters/elbezar_arrival.json":				"file(data/gm/campaigns/remove_firefly_clan.json)",
+		"stonehearth_ace/data/gm/campaigns/candledark_ace/arcs/trigger/encounters/elbezar_carpenter_recipe_unlock.json":"file(data/gm/campaigns/remove_firefly_clan.json)",
+		"stonehearth_ace/data/gm/campaigns/candledark_ace/arcs/trigger/encounters/treat_explanation_recipe_unlock.json":"file(data/gm/campaigns/remove_firefly_clan.json)",
 
 		"stonehearth_ace:data:merchants:exotic_goods": "file(data/mercantile/merchants/exotic_goods.json)",
 
@@ -916,7 +925,8 @@
 		"swamp_goblins/jobs/bonesmith/recipes/recipes.json":"stonehearth_ace/swamp_goblins/jobs/bonesmith/ace_recipes/ace_recipes.json",
 		"swamp_goblins/jobs/shaman/recipes/recipes.json":[
 			"stonehearth_ace/swamp_goblins/jobs/shaman/ace_recipes/ace_recipes.json",
-			"candledark/swamp_goblins/jobs/herbalist/recipes/recipes.json"
+			"candledark/swamp_goblins/jobs/herbalist/recipes/recipes.json",
+			"rogue/swamp_goblins/jobs/shaman/recipes/rogue_recipes.json"
 		],
 
 		"stonehearth_ace:herbalist:bee_skep":		"file(jobs/herbalist/herbalist_bee_skep/herbalist_bee_skep.json)",
@@ -1043,6 +1053,12 @@
 		"swamp_goblins:armor:leather_shield":	"stonehearth_ace:mixins:armor:medium_shield",
 		"swamp_goblins:armor:varanus_shield":	"stonehearth_ace:mixins:armor:medium_shield",
 
+		"rogue:hood":	"file(entities/armor/rogue/rogue_hood.json)",
+		"rogue:hood:leather":	"file(entities/armor/rogue/rogue_hood_leather.json)",
+		"rogue:hood:studded":	"file(entities/armor/rogue/rogue_hood_studded.json)",
+		"rogue:hood:shadow":	"file(entities/armor/rogue/rogue_hood_shadow.json)",
+		"rogue:hood:master":	"file(entities/armor/rogue/rogue_hood_master.json)",
+
 		"swamp_goblins:weapons:spear":			"stonehearth_ace:mixins:weapons:twohanded_shaken_minor",
 		"swamp_goblins:weapons:crude_axe":		"stonehearth_ace:mixins:weapons:mainhand_hacking",
 		"swamp_goblins:weapons:skull_basher":	"stonehearth_ace:mixins:weapons:mainhand_fracture_minor",
@@ -1156,6 +1172,7 @@
 
 		"stonehearth_ace/swamp_goblins/jobs/goblin_ace_index.json":"swamp_goblins/jobs/goblin_ace_index.json",
 
+		"rogue/swamp_goblins/jobs/shaman/recipes/rogue_recipes.json":"swamp_goblins/jobs/shaman/recipes/rogue_recipes.json",
 		"stonehearth_ace/swamp_goblins/jobs/beast_tamer/summons_ace.json":"swamp_goblins/jobs/beast_tamer/summons_ace.json",
 		"stonehearth_ace/swamp_goblins/jobs/bonesmith/ace_recipes/ace_recipes.json":"swamp_goblins/jobs/bonesmith/ace_recipes/ace_recipes.json",
 		"stonehearth_ace/swamp_goblins/jobs/common/ace_abilities.json":		"swamp_goblins/jobs/common/ace_abilities.json",

@@ -1,7 +1,10 @@
 swamp_goblins = {}
-print("Swamp Goblins Mod version 26.8.19")
+print("Swamp Goblins Mod version 26.11.29")
 
 --[[
+
+What about in the form of totems maybe?
+Maybe stackable versions too, thinking like spore tribal phase haha
 
 I think the goblin warrior hearth should inherit the no gathering for warmth that the normal glory hearth ace has, because if I spawn in a hearth for challengers sometimes hearthlings or merchants will go to it for warmth lol and I usually put it out away from my settlement
 
@@ -81,6 +84,8 @@ mobs:
 		small black smoke blobs with glowing eyes
 
 jobs:
+	revive scavenger job?
+	
 	shiny maker
 		blacksmith like job
 		focused on upgrades

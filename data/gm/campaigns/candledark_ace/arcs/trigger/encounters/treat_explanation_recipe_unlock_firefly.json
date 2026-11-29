@@ -1,0 +1,25 @@
+{
+	"type": "encounter",
+	"encounter_type": "unlock_recipe",
+	"in_edge": "treat_explanation_recipe_unlock_firefly",
+	"out_edge": {
+		"type": "destroy_tree",
+		"root": "wait_for_treat_explanation",
+		"destroy_root": true
+	},
+	"can_start": {
+		"test_1": {
+			"firefly_check": {
+				"type": "deny_if_not",
+				"item": "kingdom",
+				"value": "swamp_goblins:kingdoms:firefly_clan"
+			}
+		}
+	},
+	"unlock_recipe_info": {
+		"job": "swamp_goblins:jobs:shaman",
+		"recipe_key": [
+			"candledark:candledark_caramel_candy"
+		]
+	}
+}
