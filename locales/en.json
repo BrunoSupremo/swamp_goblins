@@ -1647,6 +1647,11 @@
 				"description": "A special blend crafted for the youngest goblins, ensuring they grow up strong and healthy.",
 				"flavor": "Mild and easy to digest, favored by baby goblins."
 			},
+			"cattail_flour": {
+				"display_name": "Cattail Flour",
+				"description": "This flour is ground from the roots of cattail. Used just like other flour from other plants.",
+				"flavor": "Do NOT light a fire in a room covered in this stuff"
+			},
 			"fake_vegetables": {
 				"display_name": "Vegetables Substitute",
 				"description": "Goblins are not too fond of vegetables, so Shamans had to get creative to keep a healthy diet.",
@@ -1874,6 +1879,12 @@
 					"display_name": "Cattail Seeds",
 					"description": "The small seeds of a big plant"
 				},
+				"cattail_garden": {
+				"display_name": "Swamp Cattail Garden",
+				"description": "Harvestable for new plantable cattail",
+				"flavor": "Important distinction: It does not yield fiber from cattails, only the plantable mushroom, that once planted can later can be harvested for fiber or used whole.",
+				"unripe_description": "The cattail in this garden has not fully grown yet"
+			},
 				"sprout":{
 					"display_name": "Cattail Sprout",
 					"description": "Just needs some time and care."
