@@ -1,0 +1,26 @@
+{
+	"type": "recipe",
+	"effort": 44,
+	"work_units": 5,
+	"recipe_name": "i18n(swamp_goblins:entities.plants.cattail_garden.display_name)",
+	"description": "i18n(swamp_goblins:entities.plants.cattail_garden.description)",
+	"flavor": "i18n(swamp_goblins:entities.plants.cattail_garden.flavor)",
+	"portrait": "/swamp_goblins/entities/plants/clay_cattail_garden/clay_cattail_garden.png",
+	"workshop": "swamp_goblins:earthmaster:potter_kiln",
+	"level_requirement": 3,
+	"ingredients": [
+		{
+			"uri": "swamp_goblins:plants:cattail_garden",
+			"count": 1
+		},
+		{
+			"material": "clay resource",
+			"count": 2
+		}
+	],
+	"produces": [
+		{
+			"item": "swamp_goblins:plants:clay_cattail_garden"
+		}
+	]
+}
